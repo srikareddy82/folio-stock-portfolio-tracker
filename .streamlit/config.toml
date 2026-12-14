@@ -1,0 +1,22 @@
+[server]
+address = "127.0.0.1"
+showEmailPrompt = false
+maxUploadSize = 2
+
+[browser]
+serverAddress = "127.0.0.1"
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
+
+[theme]
+base = "light"
+primaryColor = "#2857d9"
+backgroundColor = "#f5f7fb"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#192942"
+borderColor = "#dce3ed"
+showWidgetBorder = true
+font = "sans-serif"
