@@ -1,0 +1,12 @@
+[project]
+name = "portfolio-tracker"
+version = "0.1.0"
+description = "A local Streamlit dashboard for a CSV of stock holdings"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "streamlit>=1.68,<2",
+    "pandas>=2.3.3,<4",
+]
+
+[tool.uv]
+package = false
